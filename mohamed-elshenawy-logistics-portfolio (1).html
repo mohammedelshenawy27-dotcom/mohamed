@@ -1,0 +1,1236 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>محمد الشناوي | أخصائي عمليات اللوجستيات والتصدير</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&family=Plus+Jakarta+Sans:wght@400;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <style>
+        :root {
+            --primary: #0f172a;
+            --secondary: #1e293b;
+            --accent: #0284c7;
+            --accent-hover: #0369a1;
+            --gold: #f59e0b;
+            --success: #16a34a;
+            --bg-light: #f8fafc;
+            --text-dark: #0f172a;
+            --text-muted: #475569;
+            --white: #ffffff;
+            --border: #e2e8f0;
+            --shadow: 0 10px 25px -5px rgba(15, 23, 42, 0.08);
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: 'Cairo', sans-serif;
+            background-color: var(--bg-light);
+            color: var(--text-dark);
+            line-height: 1.7;
+            transition: all 0.3s ease;
+        }
+
+        body[dir="ltr"] {
+            font-family: 'Plus Jakarta Sans', sans-serif;
+        }
+
+        /* Navbar */
+        header {
+            background: rgba(15, 23, 42, 0.95);
+            backdrop-filter: blur(10px);
+            position: fixed;
+            top: 0;
+            width: 100%;
+            z-index: 1000;
+            border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+        }
+
+        .nav-container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 1rem 1.5rem;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .logo {
+            color: var(--white);
+            font-size: 1.4rem;
+            font-weight: 800;
+            text-decoration: none;
+            display: flex;
+            align-items: center;
+            gap: 0.6rem;
+        }
+
+        .logo i {
+            color: var(--gold);
+        }
+
+        .nav-links {
+            display: flex;
+            list-style: none;
+            gap: 1.8rem;
+            align-items: center;
+        }
+
+        .nav-links a {
+            color: #cbd5e1;
+            text-decoration: none;
+            font-weight: 600;
+            font-size: 0.92rem;
+            transition: color 0.3s;
+        }
+
+        .nav-links a:hover {
+            color: var(--gold);
+        }
+
+        .lang-btn {
+            background: var(--accent);
+            color: var(--white);
+            border: none;
+            padding: 0.5rem 1.1rem;
+            border-radius: 8px;
+            font-weight: 700;
+            cursor: pointer;
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+            font-family: inherit;
+            transition: background 0.3s, transform 0.2s;
+        }
+
+        .lang-btn:hover {
+            background: var(--accent-hover);
+            transform: translateY(-2px);
+        }
+
+        /* Hero Section */
+        .hero {
+            background: linear-gradient(135deg, #0f172a 0%, #1e293b 60%, #0c4a6e 100%);
+            color: var(--white);
+            padding: 8.5rem 1.5rem 5.5rem;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .hero-container {
+            max-width: 1200px;
+            margin: 0 auto;
+            display: grid;
+            grid-template-columns: 1.3fr 0.7fr;
+            gap: 3rem;
+            align-items: center;
+        }
+
+        .badge {
+            display: inline-block;
+            background: rgba(245, 158, 11, 0.15);
+            color: var(--gold);
+            border: 1px solid rgba(245, 158, 11, 0.3);
+            padding: 0.4rem 1rem;
+            border-radius: 50px;
+            font-size: 0.9rem;
+            font-weight: 700;
+            margin-bottom: 1.2rem;
+        }
+
+        .hero h1 {
+            font-size: 2.8rem;
+            font-weight: 800;
+            line-height: 1.25;
+            margin-bottom: 1rem;
+        }
+
+        .hero h1 span {
+            color: #38bdf8;
+        }
+
+        .hero p {
+            color: #cbd5e1;
+            font-size: 1.15rem;
+            margin-bottom: 2rem;
+            max-width: 650px;
+        }
+
+        .hero-btns {
+            display: flex;
+            gap: 1rem;
+            flex-wrap: wrap;
+        }
+
+        .btn-primary {
+            background: var(--gold);
+            color: var(--primary);
+            padding: 0.85rem 1.8rem;
+            border-radius: 10px;
+            text-decoration: none;
+            font-weight: 800;
+            display: inline-flex;
+            align-items: center;
+            gap: 0.6rem;
+            transition: transform 0.2s, box-shadow 0.2s;
+        }
+
+        .btn-primary:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 10px 20px rgba(245, 158, 11, 0.3);
+        }
+
+        .btn-outline {
+            border: 2px solid rgba(255, 255, 255, 0.25);
+            color: var(--white);
+            padding: 0.85rem 1.8rem;
+            border-radius: 10px;
+            text-decoration: none;
+            font-weight: 700;
+            display: inline-flex;
+            align-items: center;
+            gap: 0.6rem;
+            transition: background 0.3s, border-color 0.3s;
+        }
+
+        .btn-outline:hover {
+            background: rgba(255, 255, 255, 0.1);
+            border-color: var(--white);
+        }
+
+        .hero-image-card {
+            background: rgba(255, 255, 255, 0.05);
+            border: 1px solid rgba(255, 255, 255, 0.15);
+            border-radius: 24px;
+            padding: 1.2rem;
+            text-align: center;
+            backdrop-filter: blur(8px);
+        }
+
+        .hero-image-card img {
+            width: 100%;
+            max-width: 310px;
+            height: 350px;
+            object-fit: cover;
+            border-radius: 18px;
+            border: 3px solid var(--gold);
+            background: #1e293b;
+        }
+
+        .image-caption {
+            margin-top: 1rem;
+            font-weight: 700;
+            color: #e2e8f0;
+            font-size: 1rem;
+        }
+
+        /* Stats Strip */
+        .stats-section {
+            max-width: 1200px;
+            margin: -2.8rem auto 0;
+            padding: 0 1.5rem;
+            position: relative;
+            z-index: 10;
+        }
+
+        .stats-grid {
+            background: var(--white);
+            border-radius: 18px;
+            box-shadow: var(--shadow);
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            padding: 2rem;
+            gap: 1.5rem;
+            border: 1px solid var(--border);
+        }
+
+        .stat-item {
+            text-align: center;
+            padding: 0.5rem;
+        }
+
+        .stat-item i {
+            font-size: 1.8rem;
+            color: var(--accent);
+            margin-bottom: 0.6rem;
+        }
+
+        .stat-item h3 {
+            font-size: 1.4rem;
+            font-weight: 800;
+            color: var(--primary);
+        }
+
+        .stat-item p {
+            color: var(--text-muted);
+            font-size: 0.9rem;
+            font-weight: 600;
+        }
+
+        /* Sections General */
+        section {
+            padding: 4.5rem 1.5rem;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        .section-header {
+            text-align: center;
+            margin-bottom: 3rem;
+        }
+
+        .section-header span {
+            color: var(--accent);
+            font-weight: 800;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            font-size: 0.9rem;
+        }
+
+        .section-header h2 {
+            font-size: 2.2rem;
+            font-weight: 800;
+            color: var(--primary);
+            margin-top: 0.4rem;
+        }
+
+        /* Services / Expertise Grid with Field Images */
+        .cards-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(340px, 1fr));
+            gap: 1.8rem;
+        }
+
+        .card {
+            background: var(--white);
+            border-radius: 18px;
+            overflow: hidden;
+            border: 1px solid var(--border);
+            box-shadow: var(--shadow);
+            transition: transform 0.3s, border-color 0.3s;
+            display: flex;
+            flex-direction: column;
+        }
+
+        .card:hover {
+            transform: translateY(-6px);
+            border-color: var(--accent);
+        }
+
+        .card-media {
+            position: relative;
+            height: 175px;
+            overflow: hidden;
+            background: #e2e8f0;
+        }
+
+        .card-media img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transition: transform 0.45s ease;
+        }
+
+        .card:hover .card-media img {
+            transform: scale(1.06);
+        }
+
+        .card-tag-pill {
+            position: absolute;
+            bottom: 10px;
+            inset-inline-start: 12px;
+            background: rgba(15, 23, 42, 0.85);
+            color: #fff;
+            padding: 0.25rem 0.7rem;
+            border-radius: 999px;
+            font-size: 0.78rem;
+            font-weight: 700;
+            backdrop-filter: blur(4px);
+        }
+
+        .card-body {
+            padding: 1.6rem;
+            flex: 1;
+        }
+
+        .card-top-row {
+            display: flex;
+            align-items: center;
+            gap: 0.75rem;
+            margin-bottom: 0.85rem;
+        }
+
+        .card-icon {
+            width: 44px;
+            height: 44px;
+            background: #e0f2fe;
+            color: var(--accent);
+            border-radius: 12px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 1.2rem;
+            flex-shrink: 0;
+        }
+
+        .card h3 {
+            font-size: 1.2rem;
+            font-weight: 800;
+            color: var(--primary);
+        }
+
+        .card p {
+            color: var(--text-muted);
+            font-size: 0.96rem;
+        }
+
+        /* Animated Live Tracking & Workflow Section */
+        .motion-showcase {
+            background: linear-gradient(145deg, #0f172a 0%, #172554 100%);
+            color: var(--white);
+            border-radius: 26px;
+            padding: 3rem 2rem;
+            box-shadow: var(--shadow);
+            border: 1px solid rgba(255, 255, 255, 0.12);
+        }
+
+        .motion-grid {
+            display: grid;
+            grid-template-columns: 1.25fr 0.75fr;
+            gap: 2rem;
+            align-items: center;
+            margin-top: 2rem;
+        }
+
+        .svg-stage {
+            background: rgba(255, 255, 255, 0.04);
+            border: 1px solid rgba(255, 255, 255, 0.14);
+            border-radius: 20px;
+            padding: 1.2rem;
+        }
+
+        .svg-stage svg {
+            width: 100%;
+            height: auto;
+            display: block;
+        }
+
+        @keyframes moveCargoPulse {
+            0% { transform: translateX(0px); opacity: 0.75; }
+            50% { transform: translateX(14px); opacity: 1; }
+            100% { transform: translateX(0px); opacity: 0.75; }
+        }
+
+        @keyframes craneBob {
+            0%, 100% { transform: translateY(0px); }
+            50% { transform: translateY(8px); }
+        }
+
+        @keyframes statusBlink {
+            0%, 100% { opacity: 1; transform: scale(1); }
+            50% { opacity: 0.45; transform: scale(1.25); }
+        }
+
+        .anim-truck {
+            animation: moveCargoPulse 3.2s ease-in-out infinite;
+        }
+
+        .anim-crane {
+            animation: craneBob 2.8s ease-in-out infinite;
+        }
+
+        .live-dot {
+            width: 10px;
+            height: 10px;
+            border-radius: 50%;
+            background: #22c55e;
+            display: inline-block;
+            animation: statusBlink 1.5s infinite;
+        }
+
+        .tracker-panel {
+            background: rgba(15, 23, 42, 0.65);
+            border: 1px solid rgba(255, 255, 255, 0.12);
+            border-radius: 20px;
+            padding: 1.5rem;
+        }
+
+        .tracker-header {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            margin-bottom: 1.2rem;
+            padding-bottom: 0.8rem;
+            border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+        }
+
+        .tracker-step {
+            display: flex;
+            align-items: flex-start;
+            gap: 0.85rem;
+            padding: 0.75rem 0;
+            border-bottom: 1px dashed rgba(255, 255, 255, 0.1);
+        }
+
+        .tracker-step:last-child {
+            border-bottom: none;
+        }
+
+        .step-badge {
+            width: 28px;
+            height: 28px;
+            border-radius: 8px;
+            background: rgba(56, 189, 248, 0.18);
+            color: #38bdf8;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-weight: 800;
+            font-size: 0.85rem;
+            flex-shrink: 0;
+        }
+
+        .step-badge.done {
+            background: rgba(34, 197, 94, 0.2);
+            color: #4ade80;
+        }
+
+        .step-badge.gold {
+            background: rgba(245, 158, 11, 0.2);
+            color: #fbbf24;
+        }
+
+        /* Financial Reports & Dashboards Showcase */
+        .reports-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+            gap: 1.8rem;
+        }
+
+        .report-card {
+            background: var(--white);
+            border-radius: 18px;
+            overflow: hidden;
+            border: 1px solid var(--border);
+            box-shadow: var(--shadow);
+            transition: transform 0.3s, border-color 0.3s;
+        }
+
+        .report-card:hover {
+            transform: translateY(-5px);
+            border-color: var(--accent);
+        }
+
+        .report-preview {
+            padding: 1.35rem;
+            background: linear-gradient(135deg, #0f172a 0%, #1e293b 100%);
+            color: var(--white);
+            border-bottom: 1px solid var(--border);
+        }
+
+        .mini-bars {
+            display: flex;
+            align-items: flex-end;
+            gap: 0.55rem;
+            height: 92px;
+            margin-top: 1rem;
+            padding: 0.5rem 0.75rem;
+            background: rgba(255, 255, 255, 0.05);
+            border-radius: 12px;
+        }
+
+        .mini-bar {
+            flex: 1;
+            border-radius: 6px 6px 0 0;
+            background: linear-gradient(180deg, #38bdf8 0%, #0284c7 100%);
+            transition: transform 0.3s ease;
+        }
+
+        .mini-bar.gold-bar {
+            background: linear-gradient(180deg, #fbbf24 0%, #d97706 100%);
+        }
+
+        .mini-bar.green-bar {
+            background: linear-gradient(180deg, #4ade80 0%, #16a34a 100%);
+        }
+
+        .report-body {
+            padding: 1.5rem;
+        }
+
+        .report-body h3 {
+            font-size: 1.15rem;
+            font-weight: 800;
+            color: var(--primary);
+            margin-bottom: 0.55rem;
+        }
+
+        .report-body p {
+            color: var(--text-muted);
+            font-size: 0.94rem;
+        }
+
+        /* Work Experience Sequence */
+        .timeline-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+            gap: 1.5rem;
+        }
+
+        .timeline-card {
+            background: var(--white);
+            border-radius: 16px;
+            padding: 1.6rem;
+            border: 1px solid var(--border);
+            box-shadow: var(--shadow);
+            position: relative;
+        }
+
+        .timeline-phase {
+            display: inline-block;
+            background: #e0f2fe;
+            color: var(--accent);
+            font-weight: 800;
+            font-size: 0.82rem;
+            padding: 0.25rem 0.75rem;
+            border-radius: 999px;
+            margin-bottom: 0.8rem;
+        }
+
+        .timeline-card h3 {
+            font-size: 1.15rem;
+            font-weight: 800;
+            color: var(--primary);
+            margin-bottom: 0.5rem;
+        }
+
+        .timeline-card p {
+            color: var(--text-muted);
+            font-size: 0.94rem;
+        }
+
+        /* Ports & Platforms */
+        .ports-wrapper {
+            background: var(--primary);
+            color: var(--white);
+            border-radius: 24px;
+            padding: 3.5rem 2.5rem;
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 3rem;
+            align-items: center;
+        }
+
+        .ports-list {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 1rem;
+            margin-top: 1.5rem;
+        }
+
+        .port-tag {
+            background: rgba(255, 255, 255, 0.08);
+            border: 1px solid rgba(255, 255, 255, 0.15);
+            padding: 0.9rem 1.1rem;
+            border-radius: 12px;
+            display: flex;
+            align-items: center;
+            gap: 0.7rem;
+            font-weight: 700;
+        }
+
+        .port-tag i {
+            color: var(--gold);
+        }
+
+        .tools-box {
+            background: rgba(255, 255, 255, 0.05);
+            border: 1px solid rgba(255, 255, 255, 0.12);
+            border-radius: 18px;
+            padding: 2rem;
+        }
+
+        .tool-row {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 0.85rem 0;
+            border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+            gap: 0.75rem;
+        }
+
+        .tool-row:last-child {
+            border-bottom: none;
+        }
+
+        .tool-badge {
+            background: var(--accent);
+            padding: 0.25rem 0.75rem;
+            border-radius: 6px;
+            font-size: 0.8rem;
+            font-weight: 700;
+            flex-shrink: 0;
+        }
+
+        /* Contact Section */
+        .contact-box {
+            background: var(--white);
+            border-radius: 24px;
+            padding: 3.5rem 2rem;
+            text-align: center;
+            border: 1px solid var(--border);
+            box-shadow: var(--shadow);
+        }
+
+        .contact-links {
+            display: flex;
+            justify-content: center;
+            gap: 1.2rem;
+            flex-wrap: wrap;
+            margin-top: 2rem;
+        }
+
+        .contact-btn {
+            padding: 0.9rem 1.6rem;
+            border-radius: 12px;
+            text-decoration: none;
+            font-weight: 700;
+            display: inline-flex;
+            align-items: center;
+            gap: 0.6rem;
+            transition: transform 0.2s;
+        }
+
+        .contact-btn:hover {
+            transform: translateY(-3px);
+        }
+
+        .linkedin { background: #0a66c2; color: white; }
+        .whatsapp { background: #16a34a; color: white; }
+        .email { background: var(--primary); color: white; }
+
+        .direct-info {
+            margin-top: 1.5rem;
+            display: flex;
+            justify-content: center;
+            gap: 1.5rem;
+            flex-wrap: wrap;
+            color: var(--text-muted);
+            font-size: 0.95rem;
+            font-weight: 600;
+        }
+
+        .direct-info span {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.4rem;
+        }
+
+        footer {
+            background: var(--primary);
+            color: #94a3b8;
+            text-align: center;
+            padding: 2rem 1rem;
+            font-size: 0.9rem;
+        }
+
+        @media (max-width: 960px) {
+            .hero-container, .ports-wrapper, .motion-grid {
+                grid-template-columns: 1fr;
+                text-align: center;
+            }
+            .hero-btns {
+                justify-content: center;
+            }
+            .stats-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+            .nav-links {
+                display: none;
+            }
+            .card-top-row, .tracker-step {
+                text-align: start;
+            }
+        }
+    </style>
+</head>
+<body dir="rtl">
+
+    <!-- Header -->
+    <header>
+        <div class="nav-container">
+            <a href="#" class="logo">
+                <i class="fa-solid fa-ship"></i>
+                <span data-ar="محمد الشناوي" data-en="Mohamed El-Shenawy">محمد الشناوي</span>
+            </a>
+            <ul class="nav-links">
+                <li><a href="#expertise" data-ar="الخبرات والمهام" data-en="Expertise">الخبرات والمهام</a></li>
+                <li><a href="#live-motion" data-ar="متابعة الشغل" data-en="Live Tracking">متابعة الشغل</a></li>
+                <li><a href="#finance-bi" data-ar="التقارير والداشبورد" data-en="Reports & BI">التقارير والداشبورد</a></li>
+                <li><a href="#contact" data-ar="تواصل معي" data-en="Contact">تواصل معي</a></li>
+            </ul>
+            <button class="lang-btn" onclick="toggleLanguage()" id="langBtn">
+                <i class="fa-solid fa-globe"></i>
+                <span>English</span>
+            </button>
+        </div>
+    </header>
+
+    <!-- Hero -->
+    <section class="hero" style="max-width: 100%;">
+        <div class="hero-container">
+            <div>
+                <span class="badge" data-ar="أخصائي عمليات اللوجستيات والتصدير | نظم معلومات" data-en="Export & Port Logistics Specialist | MIS">
+                    أخصائي عمليات اللوجستيات والتصدير | نظم معلومات
+                </span>
+                <h1 data-ar="إدارة احترافية لعمليات <span>الشحن البحري والتخليص الجمركي</span>" data-en="Streamlining <span>Maritime Shipping & Export Operations</span>">
+                    إدارة احترافية لعمليات <span>الشحن البحري والتخليص الجمركي</span>
+                </h1>
+                <p data-ar="أعمل على تنسيق حركة الأساطيل والنقل البري، إدارة تعتيق وتحميل الحاويات بالموانئ المصرية، وإنجاز الإجراءات الرقمية عبر منظومة نافذة والخطوط الملاحية، مدعوماً بتحليل البيانات والتقارير المالية."
+                   data-en="Coordinating fleet dispatching, port container stuffing operations across major Egyptian ports, digital customs clearance via Nafeza, and shipping line portals, backed by data-driven operational dashboards.">
+                    أعمل على تنسيق حركة الأساطيل والنقل البري، إدارة تعتيق وتحميل الحاويات بالموانئ المصرية، وإنجاز الإجراءات الرقمية عبر منظومة نافذة والخطوط الملاحية، مدعوماً بتحليل البيانات والتقارير المالية.
+                </p>
+                <div class="hero-btns">
+                    <a href="#contact" class="btn-primary">
+                        <i class="fa-solid fa-paper-plane"></i>
+                        <span data-ar="تواصل معي الآن" data-en="Get In Touch">تواصل معي الآن</span>
+                    </a>
+                    <a href="#expertise" class="btn-outline">
+                        <i class="fa-solid fa-briefcase"></i>
+                        <span data-ar="استكشف خبراتي الميدانية" data-en="Explore My Experience">استكشف خبراتي الميدانية</span>
+                    </a>
+                </div>
+            </div>
+
+            <div class="hero-image-card">
+                <img src="profile.jpg" alt="Mohamed El-Shenawy" onerror="this.src='https://images.unsplash.com/photo-1586528116311-ad8dd3c8310d?auto=format&fit=crop&w=600&q=80'">
+                <div class="image-caption" data-ar="محمد الشناوي — عمليات اللوجستيات والتصدير" data-en="Mohamed El-Shenawy — Export & Logistics Operations">
+                    محمد الشناوي — عمليات اللوجستيات والتصدير
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Stats Strip -->
+    <div class="stats-section">
+        <div class="stats-grid">
+            <div class="stat-item">
+                <i class="fa-solid fa-anchor"></i>
+                <h3 data-ar="4 موانئ رئيسية" data-en="4 Major Ports">4 موانئ رئيسية</h3>
+                <p data-ar="السخنة، بورسعيد، دمياط، أكتوبر" data-en="Sokhna, Port Said, Damietta, October">السخنة، بورسعيد، دمياط، أكتوبر</p>
+            </div>
+            <div class="stat-item">
+                <i class="fa-solid fa-file-shield"></i>
+                <h3 data-ar="نافذة & VGM" data-en="Nafeza & VGM">نافذة & VGM</h3>
+                <p data-ar="تخليص رقمي وبيانات الوزن المؤكد" data-en="Digital Customs & CMA CGM Portals">تخليص رقمي وبيانات الوزن المؤكد</p>
+            </div>
+            <div class="stat-item">
+                <i class="fa-solid fa-truck-fast"></i>
+                <h3 data-ar="إدارة الأساطيل" data-en="Fleet Dispatch">إدارة الأساطيل</h3>
+                <p data-ar="متابعة النقل من المحاجر للموانئ" data-en="Quarry-to-Port Transit Tracking">متابعة النقل من المحاجر للموانئ</p>
+            </div>
+            <div class="stat-item">
+                <i class="fa-solid fa-chart-line"></i>
+                <h3 data-ar="Excel & Power BI" data-en="Excel & Power BI">Excel & Power BI</h3>
+                <p data-ar="لوحات مؤشرات ومراجعة التكاليف" data-en="KPI Dashboards & Cost Auditing">لوحات مؤشرات ومراجعة التكاليف</p>
+            </div>
+        </div>
+    </div>
+
+    <!-- Core Expertise with Photos -->
+    <section id="expertise">
+        <div class="section-header">
+            <span data-ar="خبراتي في الميدان والعمليات" data-en="HANDS-ON EXPERIENCE & WORK">خبراتي في الميدان والعمليات</span>
+            <h2 data-ar="مجالات الخبرة في اللوجستيات وسلاسل الإمداد" data-en="Logistics & Supply Chain Expertise">مجالات الخبرة في اللوجستيات وسلاسل الإمداد</h2>
+        </div>
+
+        <div class="cards-grid">
+            <!-- 1. Port Operations -->
+            <div class="card">
+                <div class="card-media">
+                    <img src="https://media.istockphoto.com/id/2123124996/photo/low-angle-aerial-shot-of-cranes-looming-over-container-ship.jpg?s=612x612&w=0&k=20&c=ple5acFVT_AT1SCZCbkXT0ZEXLMQ-3dFTCGRisGSYVA=" alt="Port Container Ship & Cranes">
+                    <span class="card-tag-pill" data-ar="عمليات الموانئ" data-en="Port Operations">عمليات الموانئ</span>
+                </div>
+                <div class="card-body">
+                    <div class="card-top-row">
+                        <div class="card-icon"><i class="fa-solid fa-boxes-packing"></i></div>
+                        <h3 data-ar="عمليات الموانئ وتستيف الحاويات" data-en="Port Operations & Container Stuffing">عمليات الموانئ وتستيف الحاويات</h3>
+                    </div>
+                    <p data-ar="الإشراف على تفريغ وتحميل البضائع وتعتيق وتستيف الحاويات التصديرية لخامات الحجر الجيري وكربونات الكالسيوم ومتابعة دخول وخروج الحاويات بالموانئ."
+                       data-en="Supervising cargo unloading, handling, and export container stuffing for limestone and calcium carbonate shipments across ports.">
+                        الإشراف على تفريغ وتحميل البضائع وتعتيق وتستيف الحاويات التصديرية لخامات الحجر الجيري وكربونات الكالسيوم ومتابعة دخول وخروج الحاويات بالموانئ.
+                    </p>
+                </div>
+            </div>
+
+            <!-- 2. Fleet Dispatch -->
+            <div class="card">
+                <div class="card-media">
+                    <img src="https://www.transervice.com/wp-content/uploads/2024/12/DSC_0055-1024x680.jpg" alt="Freight Fleet Trucks">
+                    <span class="card-tag-pill" data-ar="النقل والأساطيل" data-en="Fleet & Transport">النقل والأساطيل</span>
+                </div>
+                <div class="card-body">
+                    <div class="card-top-row">
+                        <div class="card-icon"><i class="fa-solid fa-route"></i></div>
+                        <h3 data-ar="توجيه الأساطيل والنقل البري" data-en="Fleet Dispatching & Inland Transport">توجيه الأساطيل والنقل البري</h3>
+                    </div>
+                    <p data-ar="تنظيم التحركات اليومية لسيارات الشركة ومقاولي النقل الخارجيين من مواقع التحميل في المنيا وبني سويف ومتابعة مسارات السير حتى الموانئ البحرية."
+                       data-en="Coordinating daily dispatches for company trucks and external transport contractors from Minya & Beni Suef sites to seaports.">
+                        تنظيم التحركات اليومية لسيارات الشركة ومقاولي النقل الخارجيين من مواقع التحميل في المنيا وبني سويف ومتابعة مسارات السير حتى الموانئ البحرية.
+                    </p>
+                </div>
+            </div>
+
+            <!-- 3. Container Yard & Port Systems -->
+            <div class="card">
+                <div class="card-media">
+                    <img src="https://loadmaster.ai/wp-content/uploads/2026/01/Aerial-view-of-container-yard-stacks-and-equipment.png" alt="Container Terminal Yard">
+                    <span class="card-tag-pill" data-ar="نافذة & فاز & VGM" data-en="Nafeza & FAS & VGM">نافذة & فاز & VGM</span>
+                </div>
+                <div class="card-body">
+                    <div class="card-top-row">
+                        <div class="card-icon"><i class="fa-solid fa-laptop-file"></i></div>
+                        <h3 data-ar="المنصات الجمركية والملاحية الرقمية" data-en="Digital Customs & Maritime Portals">المنصات الجمركية والملاحية الرقمية</h3>
+                    </div>
+                    <p data-ar="إدراج بيانات التستيف على منظومة نافذة الجمركية، إدارة بوابات سيستم فاز (DP World Sokhna)، وتقديم إقرارات الوزن المؤكد (VGM) على بوابة CMA CGM."
+                       data-en="Filing stuffing manifests on Nafeza customs platform, managing DP World Sokhna (FAS) gate additions, and submitting VGM declarations on CMA CGM.">
+                        إدراج بيانات التستيف على منظومة نافذة الجمركية، إدارة بوابات سيستم فاز (DP World Sokhna)، وتقديم إقرارات الوزن المؤكد (VGM) على بوابة CMA CGM.
+                    </p>
+                </div>
+            </div>
+
+            <!-- 4. Storage, Docs & L/C -->
+            <div class="card">
+                <div class="card-media">
+                    <img src="https://axell-group.com/en/wp-content/uploads/sites/2/2026/01/Retail-storage-1024x683.png" alt="Logistics Inventory and Operations">
+                    <span class="card-tag-pill" data-ar="مستندات وحسابات" data-en="Docs & Accounts">مستندات وحسابات</span>
+                </div>
+                <div class="card-body">
+                    <div class="card-top-row">
+                        <div class="card-icon"><i class="fa-solid fa-file-invoice-dollar"></i></div>
+                        <h3 data-ar="مستندات التصدير والاعتمادات والحسابات" data-en="Export Docs, L/C & Accounts">مستندات التصدير والاعتمادات والحسابات</h3>
+                    </div>
+                    <p data-ar="مراجعة الفواتير التجارية وبوالص الشحن (B/L) والاعتمادات المستندية (L/C)، وتسوية حسابات مقاولي النقل والعمالة وعهد التصاريح بدقة."
+                       data-en="Processing Commercial Invoices, Bills of Lading (B/L), Letter of Credit (L/C) terms, and reconciling contractor ledgers and permit petty cash.">
+                        مراجعة الفواتير التجارية وبوالص الشحن (B/L) والاعتمادات المستندية (L/C)، وتسوية حسابات مقاولي النقل والعمالة وعهد التصاريح بدقة.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Animated Motion & Live Work Tracking -->
+    <section id="live-motion">
+        <div class="motion-showcase">
+            <div class="section-header" style="margin-bottom: 1.5rem;">
+                <span style="color: var(--gold);" data-ar="رسومات متحركة ومتابعة التشغيل" data-en="ANIMATED WORKFLOW & TRACKING">رسومات متحركة ومتابعة التشغيل</span>
+                <h2 style="color: var(--white);" data-ar="متابعة حركة الشحنة والعمليات لحظة بلحظة" data-en="Real-Time Shipment & Operations Flow">متابعة حركة الشحنة والعمليات لحظة بلحظة</h2>
+            </div>
+
+            <div class="motion-grid">
+                <!-- Animated SVG Diagram -->
+                <div class="svg-stage">
+                    <svg viewBox="0 0 760 290" role="img" aria-label="Animated logistics flow from quarry and truck dispatch to container stuffing and port shipping">
+                        <defs>
+                            <linearGradient id="skyGrad" x1="0" y1="0" x2="1" y2="1">
+                                <stop offset="0%" stop-color="#0ea5e9" stop-opacity="0.18"/>
+                                <stop offset="100%" stop-color="#f59e0b" stop-opacity="0.12"/>
+                            </linearGradient>
+                        </defs>
+                        <rect x="8" y="8" width="744" height="274" rx="16" fill="url(#skyGrad)" stroke="rgba(255,255,255,0.14)" />
+
+                        <!-- Route Line -->
+                        <path d="M 195 143 L 295 143 M 460 143 L 555 143" stroke="#38bdf8" stroke-width="4" stroke-dasharray="10 8" fill="none" />
+
+                        <!-- Node 1: Quarry / Dispatch -->
+                        <g transform="translate(45, 78)">
+                            <rect x="0" y="0" width="150" height="130" rx="14" fill="#0f172a" stroke="#38bdf8" stroke-width="2" />
+                            <text x="75" y="30" text-anchor="middle" fill="#38bdf8" font-size="13" font-weight="bold">1. تحميل وتوجيه</text>
+                            <g class="anim-truck">
+                                <rect x="28" y="54" width="66" height="32" rx="5" fill="#f59e0b" />
+                                <rect x="94" y="64" width="24" height="22" rx="4" fill="#e2e8f0" />
+                                <circle cx="44" cy="91" r="8" fill="#64748b" />
+                                <circle cx="104" cy="91" r="8" fill="#64748b" />
+                            </g>
+                            <text x="75" y="116" text-anchor="middle" fill="#cbd5e1" font-size="11">المنيا وبني سويف</text>
+                        </g>
+
+                        <!-- Node 2: Customs & Stuffing -->
+                        <g transform="translate(295, 78)">
+                            <rect x="0" y="0" width="165" height="130" rx="14" fill="#0f172a" stroke="#f59e0b" stroke-width="2" />
+                            <text x="82" y="30" text-anchor="middle" fill="#fbbf24" font-size="13" font-weight="bold">2. نافذة وفاز وتستيف</text>
+                            <g class="anim-crane">
+                                <line x1="82" y1="42" x2="82" y2="62" stroke="#38bdf8" stroke-width="3" />
+                                <rect x="52" y="62" width="60" height="24" rx="4" fill="#0284c7" />
+                            </g>
+                            <text x="82" y="116" text-anchor="middle" fill="#cbd5e1" font-size="11">VGM + بيان التستيف</text>
+                        </g>
+
+                        <!-- Node 3: Port & Analytics -->
+                        <g transform="translate(555, 78)">
+                            <rect x="0" y="0" width="160" height="130" rx="14" fill="#0f172a" stroke="#22c55e" stroke-width="2" />
+                            <text x="80" y="30" text-anchor="middle" fill="#4ade80" font-size="13" font-weight="bold">3. الميناء والتقارير</text>
+                            <path d="M 32 82 Q 80 68 128 82 L 116 98 L 44 98 Z" fill="#38bdf8" />
+                            <rect x="56" y="54" width="48" height="18" rx="3" fill="#f59e0b" />
+                            <text x="80" y="116" text-anchor="middle" fill="#cbd5e1" font-size="11">B/L + Excel & BI</text>
+                        </g>
+
+                        <!-- Bottom Status Bar -->
+                        <rect x="45" y="228" width="670" height="34" rx="10" fill="rgba(15,23,42,0.8)" />
+                        <text x="380" y="250" text-anchor="middle" fill="#e2e8f0" font-size="12" font-weight="bold">
+                            متابعة مستمرة للأسطول • الحاويات • المستندات • مراجعة التكاليف والحسابات
+                        </text>
+                    </svg>
+                </div>
+
+                <!-- Live Work Follow-Up Panel -->
+                <div class="tracker-panel">
+                    <div class="tracker-header">
+                        <strong data-ar="لوحة متابعة سير العمل اليومي" data-en="Daily Operations Follow-Up">لوحة متابعة سير العمل اليومي</strong>
+                        <span style="display: inline-flex; align-items: center; gap: 0.4rem; font-size: 0.85rem; color: #4ade80;">
+                            <span class="live-dot"></span>
+                            <span data-ar="نشط" data-en="Active">نشط</span>
+                        </span>
+                    </div>
+
+                    <div class="tracker-step">
+                        <span class="step-badge done">01</span>
+                        <div>
+                            <strong style="display: block; font-size: 0.95rem;" data-ar="جدولة النقل والتحميل" data-en="Dispatch & Loading">جدولة النقل والتحميل</strong>
+                            <small style="color: #cbd5e1;" data-ar="توزيع العربيات ومتابعة وصولها لمواقع التحميل والموانئ." data-en="Assigning trucks and tracking arrival from loading sites to ports."></small>
+                        </div>
+                    </div>
+
+                    <div class="tracker-step">
+                        <span class="step-badge gold">02</span>
+                        <div>
+                            <strong style="display: block; font-size: 0.95rem;" data-ar="الربط الرقمي (نافذة / فاز / VGM)" data-en="Nafeza / FAS / VGM Filing">الربط الرقمي (نافذة / فاز / VGM)</strong>
+                            <small style="color: #cbd5e1;" data-ar="إدخال بيانات التستيف والبوابات وتأكيد أوزان الحاويات." data-en="Submitting stuffing manifests, gate passes, and verified container weights."></small>
+                        </div>
+                    </div>
+
+                    <div class="tracker-step">
+                        <span class="step-badge">03</span>
+                        <div>
+                            <strong style="display: block; font-size: 0.95rem;" data-ar="المستندات والمراجعة المالية" data-en="Docs & Cost Audit">المستندات والمراجعة المالية</strong>
+                            <small style="color: #cbd5e1;" data-ar="مطابقة الفواتير والبوالص وحسابات المقاولين وعرض التقارير." data-en="Auditing invoices, B/Ls, contractor ledgers, and KPI dashboards."></small>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Financial Reports & Dashboards Section -->
+    <section id="finance-bi">
+        <div class="section-header">
+            <span data-ar="التقارير المالية ولوحات البيانات" data-en="FINANCIAL REPORTS & DASHBOARDS">التقارير المالية ولوحات البيانات</span>
+            <h2 data-ar="نماذج المتابعة المالية وتحليل الأداء التشغيلي" data-en="Financial Auditing & BI Dashboard Models">نماذج المتابعة المالية وتحليل الأداء التشغيلي</h2>
+        </div>
+
+        <div class="reports-grid">
+            <div class="report-card">
+                <div class="report-preview">
+                    <div style="display:flex; justify-content:space-between; font-size:0.85rem; color:#cbd5e1;">
+                        <span data-ar="مقارنة شهرية للحاويات والتكاليف" data-en="Monthly Container & Cost Comparison">مقارنة شهرية للحاويات والتكاليف</span>
+                        <span style="color:#38bdf8; font-weight:700;">Excel & BI</span>
+                    </div>
+                    <div class="mini-bars">
+                        <div class="mini-bar" style="height:55%;"></div>
+                        <div class="mini-bar" style="height:78%;"></div>
+                        <div class="mini-bar gold-bar" style="height:66%;"></div>
+                        <div class="mini-bar green-bar" style="height:90%;"></div>
+                    </div>
+                </div>
+                <div class="report-body">
+                    <h3 data-ar="داشبورد مقارنة الأداء وتكاليف الشحن" data-en="Shipping Cost & Volume Dashboard">داشبورد مقارنة الأداء وتكاليف الشحن</h3>
+                    <p data-ar="عرض مقارن لأعداد الحاويات ومصاريف النقل والموانئ والتخليص لدعم قرارات الإدارة المالية وتقليل الفروق التشغيلية."
+                       data-en="Comparative tracking of container volumes, inland freight, port charges, and customs costs for financial decision-making.">
+                        عرض مقارن لأعداد الحاويات ومصاريف النقل والموانئ والتخليص لدعم قرارات الإدارة المالية وتقليل الفروق التشغيلية.
+                    </p>
+                </div>
+            </div>
+
+            <div class="report-card">
+                <div class="report-preview">
+                    <div style="display:flex; justify-content:space-between; font-size:0.85rem; color:#cbd5e1;">
+                        <span data-ar="تسوية حسابات المقاولين والعهد" data-en="Contractor & Petty Cash Reconciliation">تسوية حسابات المقاولين والعهد</span>
+                        <span style="color:#fbbf24; font-weight:700;">Audit</span>
+                    </div>
+                    <div class="mini-bars">
+                        <div class="mini-bar gold-bar" style="height:70%;"></div>
+                        <div class="mini-bar green-bar" style="height:85%;"></div>
+                        <div class="mini-bar" style="height:60%;"></div>
+                        <div class="mini-bar green-bar" style="height:92%;"></div>
+                    </div>
+                </div>
+                <div class="report-body">
+                    <h3 data-ar="كشوف حسابات مقاولي النقل والعمالة" data-en="Transport & Labor Contractor Ledgers">كشوف حسابات مقاولي النقل والعمالة</h3>
+                    <p data-ar="مطابقة النوالين وعهد التصاريح ومستحقات التحميل والتعتيق مع فواتير الشحن والموانئ لضمان دقة التسويات المالية."
+                       data-en="Reconciling freight rates, permit petty cash, loading/stuffing fees, and shipping invoices with accounting accuracy.">
+                        مطابقة النوالين وعهد التصاريح ومستحقات التحميل والتعتيق مع فواتير الشحن والموانئ لضمان دقة التسويات المالية.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Work Experience Sequence -->
+    <section id="timeline">
+        <div class="section-header">
+            <span data-ar="منهجية العمل والخبرة" data-en="WORKFLOW & EXPERIENCE">منهجية العمل والخبرة</span>
+            <h2 data-ar="كيف أدير دورة الشحن والتصدير من البداية للنهاية" data-en="How I Manage End-to-End Export Operations">كيف أدير دورة الشحن والتصدير من البداية للنهاية</h2>
+        </div>
+
+        <div class="timeline-grid">
+            <div class="timeline-card">
+                <span class="timeline-phase" data-ar="المرحلة 1 • النقل والتجهيز" data-en="Stage 1 • Dispatch">المرحلة 1 • النقل والتجهيز</span>
+                <h3 data-ar="تنسيق التحركات والعهد" data-en="Fleet & Permit Coordination">تنسيق التحركات والعهد</h3>
+                <p data-ar="تجهيز تصاريح الدخول، متابعة عربيات الشركة والمقاولين، وضبط تحركات الحاويات الفارغة والمحملة."
+                   data-en="Preparing access permits, tracking company and external trucks, and managing empty and stuffed containers.">
+                    تجهيز تصاريح الدخول، متابعة عربيات الشركة والمقاولين، وضبط تحركات الحاويات الفارغة والمحملة.
+                </p>
+            </div>
+
+            <div class="timeline-card">
+                <span class="timeline-phase" data-ar="المرحلة 2 • التستيف والمنصات" data-en="Stage 2 • Port & Portals">المرحلة 2 • التستيف والمنصات</span>
+                <h3 data-ar="تعتيق الحاويات والربط الإلكتروني" data-en="Stuffing & Customs Portals">تعتيق الحاويات والربط الإلكتروني</h3>
+                <p data-ar="متابعة التعتيق بالميناء، إدراج بيانات التستيف على نافذة وسيستم فاز، وتقديم VGM للخطوط الملاحية."
+                   data-en="Overseeing port stuffing, filing Nafeza and DP World FAS entries, and submitting VGM to shipping lines.">
+                    متابعة التعتيق بالميناء، إدراج بيانات التستيف على نافذة وسيستم فاز، وتقديم VGM للخطوط الملاحية.
+                </p>
+            </div>
+
+            <div class="timeline-card">
+                <span class="timeline-phase" data-ar="المرحلة 3 • المستندات والمطابقة" data-en="Stage 3 • Docs & Audit">المرحلة 3 • المستندات والمطابقة</span>
+                <h3 data-ar="مراجعة المستندات وحسابات المقاولين" data-en="Export Docs & Contractor Accounts">مراجعة المستندات وحسابات المقاولين</h3>
+                <p data-ar="مراجعة الفواتير وبوالص الشحن والاعتمادات المستندية، وتصفية حسابات النقل والعمالة بدقة."
+                   data-en="Reviewing commercial invoices, B/Ls, and L/Cs while reconciling transport and labor contractor accounts.">
+                    مراجعة الفواتير وبوالص الشحن والاعتمادات المستندية، وتصفية حسابات النقل والعمالة بدقة.
+                </p>
+            </div>
+
+            <div class="timeline-card">
+                <span class="timeline-phase" data-ar="المرحلة 4 • التحليل والقرار" data-en="Stage 4 • Analytics">المرحلة 4 • التحليل والقرار</span>
+                <h3 data-ar="تقارير الأداء وتكاليف الشحن" data-en="KPI Dashboards & Cost Insights">تقارير الأداء وتكاليف الشحن</h3>
+                <p data-ar="بناء تقارير ولوحات متابعة على Excel و Power BI لمقارنة التكاليف والأحجام ودعم قرارات الإدارة."
+                   data-en="Building Excel and Power BI dashboards to compare shipping costs and volumes for management decisions.">
+                    بناء تقارير ولوحات متابعة على Excel و Power BI لمقارنة التكاليف والأحجام ودعم قرارات الإدارة.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Ports & Platforms -->
+    <section id="ports">
+        <div class="ports-wrapper">
+            <div>
+                <span style="color: var(--gold); font-weight: 800; font-size: 0.9rem;" data-ar="نطاق العمليات الميدانية" data-en="OPERATIONAL FOOTPRINT">نطاق العمليات الميدانية</span>
+                <h2 style="font-size: 2rem; margin: 0.5rem 0 1rem;" data-ar="الموانئ والمنصات الرقمية" data-en="Active Ports & Digital Platforms">الموانئ والمنصات الرقمية</h2>
+                <p style="color: #cbd5e1;" data-ar="خبرة عملية في التنسيق اليومي وإنجاز الإجراءات الجمركية واللوجستية عبر أهم الموانئ والمنافذ المصرية."
+                   data-en="Hands-on experience coordinating daily logistics and customs procedures across Egypt's key maritime and dry ports.">
+                    خبرة عملية في التنسيق اليومي وإنجاز الإجراءات الجمركية واللوجستية عبر أهم الموانئ والمنافذ المصرية.
+                </p>
+                <div class="ports-list">
+                    <div class="port-tag"><i class="fa-solid fa-location-dot"></i><span data-ar="ميناء السخنة" data-en="Ain Sokhna Port">ميناء السخنة</span></div>
+                    <div class="port-tag"><i class="fa-solid fa-location-dot"></i><span data-ar="ميناء بورسعيد (شرق وغرب)" data-en="Port Said (East & West)">ميناء بورسعيد (شرق وغرب)</span></div>
+                    <div class="port-tag"><i class="fa-solid fa-location-dot"></i><span data-ar="ميناء دمياط" data-en="Damietta Port">ميناء دمياط</span></div>
+                    <div class="port-tag"><i class="fa-solid fa-location-dot"></i><span data-ar="ميناء أكتوبر الجاف" data-en="6th of October Dry Port">ميناء أكتوبر الجاف</span></div>
+                </div>
+            </div>
+
+            <div class="tools-box">
+                <h3 style="margin-bottom: 1rem; color: var(--gold);" data-ar="الأنظمة والأدوات التقنية" data-en="Systems & Technical Stack">الأنظمة والأدوات التقنية</h3>
+                <div class="tool-row">
+                    <span data-ar="منظومة نافذة الجمركية (Nafeza)" data-en="Nafeza Customs Platform">منظومة نافذة الجمركية (Nafeza)</span>
+                    <span class="tool-badge">Customs</span>
+                </div>
+                <div class="tool-row">
+                    <span data-ar="سيستم فاز — دي بي ورلد السخنة" data-en="DP World Sokhna (FAS System)">سيستم فاز — دي بي ورلد السخنة</span>
+                    <span class="tool-badge">Terminal</span>
+                </div>
+                <div class="tool-row">
+                    <span data-ar="بوابة الخط الملاحي CMA CGM & Wilhelmsen" data-en="CMA CGM VGM & Wilhelmsen">بوابة الخط الملاحي CMA CGM & Wilhelmsen</span>
+                    <span class="tool-badge">Shipping</span>
+                </div>
+                <div class="tool-row">
+                    <span data-ar="تحليل البيانات (Advanced Excel & Power BI)" data-en="Advanced Excel & Power BI">تحليل البيانات (Advanced Excel & Power BI)</span>
+                    <span class="tool-badge">BI & Data</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact -->
+    <section id="contact">
+        <div class="contact-box">
+            <span style="color: var(--accent); font-weight: 800;" data-ar="تواصل مباشر" data-en="DIRECT CONTACT">تواصل مباشر</span>
+            <h2 style="font-size: 2rem; margin: 0.5rem 0 1rem; color: var(--primary);" data-ar="هل لديك فرصة عمل أو تعاون في مجال اللوجستيات؟" data-en="Looking for a Logistics & Export Operations Specialist?">
+                هل لديك فرصة عمل أو تعاون في مجال اللوجستيات؟
+            </h2>
+            <p style="color: var(--text-muted); max-width: 600px; margin: 0 auto;" data-ar="يسعدني تواصلك لمناقشة فرص العمل في مجال اللوجستيات، التصدير، عمليات الموانئ، أو تحليل بيانات سلاسل الإمداد."
+               data-en="Feel free to reach out to discuss roles in export operations, port logistics, shipping coordination, or supply chain data analytics.">
+                يسعدني تواصلك لمناقشة فرص العمل في مجال اللوجستيات، التصدير، عمليات الموانئ، أو تحليل بيانات سلاسل الإمداد.
+            </p>
+            <div class="contact-links">
+                <a href="https://www.linkedin.com/in/mohamed-el-shenawy-97275544a" target="_blank" rel="noopener noreferrer" class="contact-btn linkedin">
+                    <i class="fa-brands fa-linkedin"></i>
+                    <span>LinkedIn</span>
+                </a>
+                <a href="https://wa.me/201123506327" target="_blank" rel="noopener noreferrer" class="contact-btn whatsapp">
+                    <i class="fa-brands fa-whatsapp"></i>
+                    <span data-ar="واتساب (01123506327)" data-en="WhatsApp (+20 112 350 6327)">واتساب (01123506327)</span>
+                </a>
+                <a href="mailto:mohammedel.shenawy27@gmail.com" class="contact-btn email">
+                    <i class="fa-solid fa-envelope"></i>
+                    <span data-ar="البريد الإلكتروني" data-en="Email Me">البريد الإلكتروني</span>
+                </a>
+            </div>
+            <div class="direct-info">
+                <span><i class="fa-solid fa-phone" style="color: #16a34a;"></i> 01123506327</span>
+                <span><i class="fa-solid fa-envelope" style="color: #0284c7;"></i> mohammedel.shenawy27@gmail.com</span>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <p data-ar="© 2026 محمد الشناوي — جميع الحقوق محفوظة | أخصائي عمليات اللوجستيات والتصدير"
+           data-en="© 2026 Mohamed El-Shenawy — All Rights Reserved | Export & Logistics Specialist">
+            © 2026 محمد الشناوي — جميع الحقوق محفوظة | أخصائي عمليات اللوجستيات والتصدير
+        </p>
+    </footer>
+
+    <script>
+        let currentLang = 'ar';
+
+        function toggleLanguage() {
+            currentLang = currentLang === 'ar' ? 'en' : 'ar';
+            const body = document.body;
+            const html = document.documentElement;
+            const btnText = document.querySelector('#langBtn span');
+
+            if (currentLang === 'en') {
+                body.setAttribute('dir', 'ltr');
+                html.setAttribute('lang', 'en');
+                btnText.textContent = 'العربية';
+            } else {
+                body.setAttribute('dir', 'rtl');
+                html.setAttribute('lang', 'ar');
+                btnText.textContent = 'English';
+            }
+
+            document.querySelectorAll('[data-ar]').forEach(el => {
+                el.innerHTML = el.getAttribute(`data-${currentLang}`);
+            });
+        }
+    </script>
+</body>
+</html>
